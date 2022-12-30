@@ -4,12 +4,13 @@
 
 ## Design
 <p align="center"> 
-<a > <img src="boka-kth/DESIGNPlan/WEBPEAGE.pdf" alt="design" width="900" height="500"/> </a> </p>
+<a > <img src="https://github.com/MurtadhaAlobaidi/ID1212-Projekt/blob/main/boka-kth/DESIGNPlan/WEBPEAGE.png"
+ alt="design" width="500" height="600"/> </a> </p>
 
 ## USER MODEL
 <p align="center"> 
-<a > <img src="https://github.com/HenningWigforss/II1302/blob/main/icons/Ska%CC%88rmavbild%202022-05-07%20kl.%2023.09.23.png" alt="design" width="900" height="500"/> </a> </p>
+<a > <img src="https://github.com/MurtadhaAlobaidi/ID1212-Projekt/blob/main/boka-kth/DESIGNPlan/USER%20MODEL.png" alt="design" width="900" height="500"/> </a> </p>
 
 ## MoSCow MODEL
 <p align="center"> 
-<a > <img src="https://github.com/HenningWigforss/II1302/blob/main/icons/Ska%CC%88rmavbild%202022-05-07%20kl.%2023.09.23.png" alt="design" width="900" height="500"/> </a> </p>
+<a > <img src="https://github.com/MurtadhaAlobaidi/ID1212-Projekt/blob/main/boka-kth/DESIGNPlan/MoSCow.png" alt="design" width="900" height="500"/> </a> </p>
